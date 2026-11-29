@@ -61,7 +61,7 @@ export default function HomePage() {
           <div className="flex items-center justify-center border-t-2 border-ink bg-accent p-8 md:border-l-2 md:border-t-0 md:p-12">
             <div className="brutal-sm relative aspect-[345/430] w-full max-w-[345px] overflow-hidden bg-surface">
               <Image
-                src="/images/profile.png"
+                src="/images/avatar.jpg"
                 alt="Brey Laude"
                 fill
                 sizes="345px"
