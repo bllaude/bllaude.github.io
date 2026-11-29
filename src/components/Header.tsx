@@ -9,6 +9,7 @@ const navItems = [
   { href: "/work", label: "Work" },
   { href: "/project", label: "Projects" },
   { href: "/blog", label: "Posts" },
+  { href: "/contact", label: "Contact" },
 ];
 
 export default function Header() {
@@ -33,8 +34,8 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b-2 border-ink bg-surface">
-      <nav className="mx-auto flex h-[63px] max-w-site items-center justify-between gap-4 px-4 md:px-0">
-        <Link href="/" className="flex items-center gap-[11px]">
+      <nav className="mx-auto flex h-[63px] max-w-site items-center justify-between gap-2 px-4 sm:gap-4 md:px-0">
+        <Link href="/" className="flex shrink-0 items-center gap-[11px]">
           <span className="flex h-9 w-9 items-center justify-center bg-ink font-mono text-[15px] font-extrabold text-surface">
             Bl
           </span>
@@ -43,12 +44,12 @@ export default function Header() {
           </span>
         </Link>
 
-        <div className="flex items-center gap-1">
+        <div className="flex min-w-0 items-center gap-0 overflow-x-auto sm:gap-1">
           {navItems.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className={`nav-link ${isActive(item.href) ? "nav-link-active" : ""}`}
+              className={`nav-link ${isActive(item.href) ? "nav-link-active" : ""} ${item.href === "/" ? "hidden sm:inline-block" : ""}`}
             >
               {item.label}
             </Link>
@@ -58,7 +59,7 @@ export default function Header() {
         <button
           type="button"
           onClick={toggleTheme}
-          className="border-2 border-ink bg-surface px-[11px] py-[6px] text-[15px] font-semibold text-ink hover:bg-ink hover:text-surface"
+          className="shrink-0 border-2 border-ink bg-surface px-[8px] py-[6px] text-[14px] sm:px-[11px] sm:text-[15px] font-semibold text-ink hover:bg-ink hover:text-surface"
           aria-label="Toggle color theme"
         >
           {dark ? "Light" : "Dark"}

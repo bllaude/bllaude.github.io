@@ -1,7 +1,7 @@
 const links = [
   { href: "https://github.com/bllaude", label: "GitHub" },
   { href: "https://linkedin.com/in/blaude", label: "LinkedIn" },
-  { href: "mailto:laude822@proton.me", label: "Contact" },
+  { href: "/contact/", label: "Contact" },
 ];
 
 export default function Footer() {

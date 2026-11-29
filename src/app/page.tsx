@@ -123,7 +123,7 @@ export default function HomePage() {
       {/* Tech stack */}
       <section className="pt-24">
         <div className="mb-6 border-b-2 border-ink pb-4">
-          <h2 className="section-title">Tech stack (A-Z)</h2>
+          <h2 className="section-title">Tech stack</h2>
         </div>
         <div className="flex flex-wrap gap-x-2 gap-y-[10px]">
           {techStack.map((tech) => (
