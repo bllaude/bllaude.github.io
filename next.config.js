@@ -7,7 +7,7 @@ const nextConfig = {
     remotePatterns: [
       {
         protocol: 'https',
-        hostname: 'alexisdelacruz.dev',
+        hostname: 'bllaude.github.io',
       },
     ],
   },
