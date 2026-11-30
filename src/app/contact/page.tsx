@@ -34,7 +34,7 @@ export default function ContactPage() {
       </div>
 
       <p className="mt-6 max-w-[620px] text-[19px] leading-[1.6] text-muted">
-        Have a project, a role, or a security question? Send a message and I&apos;ll
+        Have a project or a security question? Send a message and I&apos;ll
         get back to you.
       </p>
 
