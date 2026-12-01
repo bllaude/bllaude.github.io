@@ -1,7 +1,7 @@
 ---
 title: "Set up rootfs of a Debian VM with virtiofsd"
 date: 2025-01-10
-description: "One-line summary shown on the blog index."
+description: ""
 tags: ["Linux", "Kernel", "Debian"]
 draft: false
 ---
