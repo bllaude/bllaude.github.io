@@ -54,18 +54,20 @@ export default function ProjectsPage() {
         {projects.map((project) => (
           <article
             key={project.title}
-            className="brutal grid grid-cols-1 md:grid-cols-[420px_1fr]"
+            className="brutal flex flex-col gap-5 p-6 sm:flex-row md:p-8"
           >
-            <div className="relative aspect-[16/9] overflow-hidden border-b-2 border-ink bg-bg md:aspect-auto md:min-h-[260px] md:border-b-0 md:border-r-2">
-              <Image
-                src={project.image}
-                alt={project.title}
-                fill
-                sizes="(min-width: 768px) 420px, 100vw"
-                className="object-cover object-top"
-              />
+            <div className="relative h-24 w-24 shrink-0 overflow-hidden border-2 border-ink bg-bg">
+              {project.image && (
+                <Image
+                  src={project.image}
+                  alt={`${project.title} logo`}
+                  fill
+                  sizes="96px"
+                  className="object-cover object-left-top"
+                />
+              )}
             </div>
-            <div className="flex flex-col gap-4 p-6 md:p-8">
+            <div className="flex min-w-0 flex-col gap-4">
               <h2 className="text-[28px] font-semibold tracking-[-0.02em] text-ink">
                 {project.title}
               </h2>
