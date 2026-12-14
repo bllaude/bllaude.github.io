@@ -6,7 +6,7 @@ tags: ["Next.js", "Cloudflare", "Supabase", "DevOps", "Security"]
 draft: false
 ---
 
-This post moves [Renta](https://rent-ph.com), a vehicle rental marketplace, from Vercel to Cloudflare Workers. Renta is a Next.js 14 App Router app on Supabase (Postgres, Auth, Storage). It has guest checkout, a host dashboard, a blog, a PWA service worker and a few hundred server components and server actions. The target was the Workers Free plan, reached through the [`@opennextjs/cloudflare`](https://opennext.js.org/cloudflare) adapter. The migration took one afternoon. Most of that time went to a framework upgrade I had been postponing, and to three runtime differences that each broke the app in a different way.
+This post moves [Rentise](https://rent-ph.com), a peer-to-peer vehicle-sharing marketplace, from Vercel to Cloudflare Workers. Renta is a Next.js 14 App Router app on Supabase (Postgres, Auth, Storage). It has guest checkout, a host dashboard, a blog, a PWA service worker and a few hundred server components and server actions. The target was the Workers Free plan, reached through the [`@opennextjs/cloudflare`](https://opennext.js.org/cloudflare) adapter. The migration took one afternoon. Most of that time went to a framework upgrade I had been postponing, and to three runtime differences that each broke the app in a different way.
 
 ## Why leave Vercel
 

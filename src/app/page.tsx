@@ -4,7 +4,7 @@ import Image from "next/image";
 const selectedProjects = [
   {
     title: "Rentise",
-    image: "/images/projects/rentise-home.png",
+    image: "/images/projects/rentise.png",
     tags: ["NextJS", "PostgreSQL", "Supabase", "Vitest"],
     link: "https://rent-ph.com/",
   },
@@ -46,7 +46,7 @@ export default function HomePage() {
               Laude
             </h1>
             <p className="mt-9 max-w-[440px] text-[19px] leading-[1.6] text-muted">
-              I build web and mobile applications, from React interfaces to Go backends.
+              Software Developer, Ethical hacker
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <Link href="/project" className="btn btn-primary">
@@ -76,7 +76,7 @@ export default function HomePage() {
       {/* Selected projects */}
       <section className="pt-24">
         <div className="section-head">
-          <h2 className="section-title">Selected projects</h2>
+          <h2 className="section-title">Projects</h2>
           <Link href="/project" className="ulink text-[17px]">
             All projects
           </Link>
@@ -84,16 +84,19 @@ export default function HomePage() {
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
           {selectedProjects.map((project) => (
             <article key={project.title} className="brutal group flex flex-col">
-              <div className="relative aspect-[16/9] overflow-hidden border-b-2 border-ink bg-bg">
-                <Image
-                  src={project.image}
-                  alt={`${project.title} screenshot`}
-                  fill
-                  sizes="(min-width: 768px) 555px, 100vw"
-                  className="object-cover object-top transition-transform duration-300 group-hover:scale-[1.03]"
-                />
-              </div>
-              <div className="px-[17px] pb-6 pt-5">
+              <div className="flex items-start gap-4 px-[17px] pb-6 pt-5">
+                <div className="relative h-16 w-16 shrink-0 overflow-hidden border-2 border-ink bg-bg">
+                  {project.image && (
+                    <Image
+                      src={project.image}
+                      alt={`${project.title} logo`}
+                      fill
+                      sizes="64px"
+                      className="object-cover object-left-top"
+                    />
+                  )}
+                </div>
+                <div className="min-w-0">
                 <h3 className="text-[24px] font-bold tracking-[-0.02em] text-ink">
                   {project.title}
                 </h3>
@@ -114,6 +117,7 @@ export default function HomePage() {
                     Visit site
                   </a>
                 )}
+                </div>
               </div>
             </article>
           ))}

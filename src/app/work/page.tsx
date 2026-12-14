@@ -1,11 +1,19 @@
 const workExperience = [
   {
+    title: "Founding Software Engineer",
+    company: "Rentise",
+    date: "2025 - Present",
+    description:
+      "Architected and shipped Rentise — a peer-to-peer vehicle-sharing marketplace on Next.js 15 (App Router) + Supabase (Postgres + RLS)",
+    tags: ["TypeScript", "NextJS", "TailwindCSS", "PostgreSQL", "Cloudflare", "Supabase", "Vitest"],
+  },
+  {
     title: "Programmer",
     company: "Zerobstacle Technologies",
     date: "2021 - 2023",
     description:
       "Focusing on frontend development to build and maintain high-quality user interfaces.",
-    tags: ["React", "JavaScript", "Frontend"],
+    tags: ["PHP", "Java", "MySQL", "Kotlin"],
   }
 ];
 
